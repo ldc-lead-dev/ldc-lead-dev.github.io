@@ -19,7 +19,7 @@ const FR_OUT_DIR = path.join(ROOT, 'fr');
 const FR_OUT_PATH = path.join(FR_OUT_DIR, 'index.html');
 
 // Keys whose content should be set via innerHTML (contain markup)
-const HTML_KEYS = new Set(['hero_title_html', 'svc_learn_html']);
+const HTML_KEYS = new Set(['hero_title_html', 'svc_learn_html', 'prod_visit_html']);
 
 const SITE_URL = 'https://www.ldc-software.com';
 
